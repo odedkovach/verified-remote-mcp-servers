@@ -1,0 +1,8 @@
+{
+  "name": "Improvado MCP",
+  "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+  "category": "Data & Analytics",
+  "site": "https://improvado.io/docs-section-topic/improvado-mcp",
+  "auth": "OAuth",
+  "maintainer": "Improvado"
+}
