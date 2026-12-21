@@ -1,0 +1,8 @@
+{
+  "name": "Vlaander engine catalogue",
+  "url": "https://api.vlaander.com/mcp/catalog",
+  "category": "Finance & Payments",
+  "site": "https://www.vlaander.com/agents/",
+  "auth": "Open",
+  "maintainer": "Vlaander LTD"
+}
