@@ -1,0 +1,8 @@
+{
+  "name": "Zipline",
+  "url": "https://zipline.fast/mcp",
+  "category": "Developer Tools",
+  "site": "https://zipline.fast/docs/mcp",
+  "auth": "OAuth",
+  "maintainer": "Zipline"
+}
