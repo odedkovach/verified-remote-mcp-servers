@@ -1,0 +1,8 @@
+{
+  "name": "Coherta",
+  "url": "https://mcp.coherta.com/mcp",
+  "category": "Data & Analytics",
+  "site": "https://www.coherta.com/uk/mcp-integration",
+  "auth": "OAuth",
+  "maintainer": "Coherta ApS"
+}
