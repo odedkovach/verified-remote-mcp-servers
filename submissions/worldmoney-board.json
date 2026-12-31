@@ -1,0 +1,8 @@
+{
+  "name": "WorldMoney Board",
+  "url": "https://worldmoney.klcautomation.net/mcp",
+  "category": "Other",
+  "site": "https://worldmoney.klcautomation.net/",
+  "auth": "Open",
+  "maintainer": "KLC Automation LLC"
+}
